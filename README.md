@@ -39,4 +39,4 @@ This project is a SQL-based Student Course Management System developed using MyS
 - GitHub
 
 ## Author
-Student Course Management SQL Capstone Project
+Vishalakshi.M
